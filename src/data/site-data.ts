@@ -87,7 +87,7 @@ export const SITE_CONFIG = {
   tagline: "Modern Banquet Hall, Marquee & Event Management Software",
   /** Replace `public/images/brand-logo.png` when your Eventra logo is ready */
   logoSrc: "/images/brand-logo.png",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://eventrabms.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://eventra-ten-alpha.vercel.app",
   email: "hello@eventrabms.com",
   phone: "+92 300 1234567",
   phoneHref: "tel:+923001234567",
