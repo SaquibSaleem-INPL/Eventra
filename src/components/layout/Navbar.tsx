@@ -10,7 +10,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function Navbar() {
-  const { openDemoModal } = useDemoModal();
+  const { openFormPopup } = useDemoModal();
   const [scrolled, setScrolled] = useState(false);
   const [activeHash, setActiveHash] = useState("#overview");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -139,7 +139,7 @@ export function Navbar() {
             variant="primary"
             size="sm"
             showArrow
-            onClick={() => openDemoModal("software")}
+            onClick={openFormPopup}
           >
             Book Live Demo
           </AnimatedButton>
@@ -208,7 +208,7 @@ export function Navbar() {
                   showArrow
                   onClick={() => {
                     setMobileOpen(false);
-                    openDemoModal("software");
+                    openFormPopup();
                   }}
                 >
                   Book Demo

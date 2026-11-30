@@ -7,47 +7,49 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { SwipeDemoPopup } from "@/components/ui/SwipeDemoPopup";
-import { FloatingDemoCta } from "@/components/ui/FloatingDemoCta";
+import { EdgeSwipeHandles } from "@/components/ui/EdgeSwipeHandles";
+import { LeftFormPopup } from "@/components/ui/LeftFormPopup";
+import { RightSoftwarePopup } from "@/components/ui/RightSoftwarePopup";
 
-type ModalPane = "form" | "software";
+type ActiveDrawer = "closed" | "form" | "software";
 
 interface DemoModalContextValue {
-  isOpen: boolean;
-  activePane: ModalPane;
-  setActivePane: (pane: ModalPane) => void;
-  openDemoModal: (pane?: ModalPane) => void;
-  closeDemoModal: () => void;
+  activeDrawer: ActiveDrawer;
+  openFormPopup: () => void;
+  openSoftwarePopup: () => void;
+  closePopup: () => void;
 }
 
 const DemoModalContext = createContext<DemoModalContextValue | null>(null);
 
 export function DemoModalProvider({ children }: { children: ReactNode }) {
-  const [isOpen, setIsOpen] = useState(false);
-  const [activePane, setActivePane] = useState<ModalPane>("software");
+  const [activeDrawer, setActiveDrawer] = useState<ActiveDrawer>("closed");
 
-  const openDemoModal = useCallback((pane: ModalPane = "software") => {
-    setActivePane(pane);
-    setIsOpen(true);
+  const openFormPopup = useCallback(() => {
+    setActiveDrawer("form");
   }, []);
 
-  const closeDemoModal = useCallback(() => {
-    setIsOpen(false);
+  const openSoftwarePopup = useCallback(() => {
+    setActiveDrawer("software");
+  }, []);
+
+  const closePopup = useCallback(() => {
+    setActiveDrawer("closed");
   }, []);
 
   return (
     <DemoModalContext.Provider
       value={{
-        isOpen,
-        activePane,
-        setActivePane,
-        openDemoModal,
-        closeDemoModal,
+        activeDrawer,
+        openFormPopup,
+        openSoftwarePopup,
+        closePopup,
       }}
     >
       {children}
-      <FloatingDemoCta />
-      <SwipeDemoPopup />
+      <EdgeSwipeHandles />
+      <LeftFormPopup />
+      <RightSoftwarePopup />
     </DemoModalContext.Provider>
   );
 }

@@ -15,7 +15,7 @@ import { AnimatedLink } from "@/components/ui/AnimatedLink";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function HeroSection() {
-  const { openDemoModal } = useDemoModal();
+  const { openFormPopup, openSoftwarePopup } = useDemoModal();
   return (
     <section
       id="overview"
@@ -97,14 +97,15 @@ export function HeroSection() {
                 variant="primary"
                 size="lg"
                 showArrow
-                onClick={() => openDemoModal("software")}
+                onClick={openFormPopup}
               >
                 {HERO_DATA.primaryCta.label}
               </AnimatedButton>
               <AnimatedButton
-                href={HERO_DATA.secondaryCta.href}
+                type="button"
                 variant="outline-light"
                 size="lg"
+                onClick={openSoftwarePopup}
               >
                 {HERO_DATA.secondaryCta.label}
               </AnimatedButton>

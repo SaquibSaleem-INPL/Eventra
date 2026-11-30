@@ -1,7 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Layers, MonitorPlay, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  ClipboardEdit,
+  Layers,
+  MonitorPlay,
+  Sparkles,
+} from "lucide-react";
 import Image from "next/image";
 import { SHOWCASE_TABS } from "@/data/site-data";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
@@ -9,7 +15,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { Reveal } from "@/components/ui/Reveal";
 
 export function CtaBannerSection() {
-  const { openDemoModal } = useDemoModal();
+  const { openFormPopup, openSoftwarePopup } = useDemoModal();
   const preview = SHOWCASE_TABS[0];
 
   return (
@@ -31,7 +37,7 @@ export function CtaBannerSection() {
               <div className="lg:col-span-6 space-y-5">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/35 text-xs font-bold uppercase tracking-wider text-brand-bright">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Interactive Demo &amp; Software Popup</span>
+                  <span>Quick Edge Popups • Swipe Either Side</span>
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -42,9 +48,9 @@ export function CtaBannerSection() {
                 </h2>
 
                 <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
-                  Launch our interactive split popup: swipe through Eventra&apos;s
-                  dashboard, hall calendar, and catering billing screens on the
-                  right while filling your quick demo request on the left.
+                  Swipe or click the Left edge anytime to open the Demo Booking
+                  Form, or swipe the Right edge to browse through Eventra&apos;s
+                  live software screens.
                 </p>
 
                 <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -53,18 +59,20 @@ export function CtaBannerSection() {
                     variant="primary"
                     size="lg"
                     showArrow
-                    onClick={() => openDemoModal("software")}
+                    onClick={openFormPopup}
                   >
-                    <MonitorPlay className="w-4.5 h-4.5" />
-                    <span>Open Interactive Popup</span>
+                    <ClipboardEdit className="w-4.5 h-4.5" />
+                    <span>Open Demo Form</span>
                   </AnimatedButton>
 
                   <AnimatedButton
-                    href="#contact"
+                    type="button"
                     variant="outline-light"
                     size="lg"
+                    onClick={openSoftwarePopup}
                   >
-                    <span>Jump to Contact Form</span>
+                    <MonitorPlay className="w-4.5 h-4.5" />
+                    <span>Swipe Software Pics</span>
                   </AnimatedButton>
                 </div>
               </div>
@@ -75,16 +83,16 @@ export function CtaBannerSection() {
                   type="button"
                   whileHover={{ y: -5, scale: 1.01 }}
                   whileTap={{ scale: 0.99 }}
-                  onClick={() => openDemoModal("software")}
+                  onClick={openSoftwarePopup}
                   className="group w-full text-left rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 p-3 hover:border-brand-bright transition-all cursor-pointer shadow-xl"
                 >
                   <div className="flex items-center justify-between px-2 pb-2.5 text-xs text-slate-200">
                     <span className="inline-flex items-center gap-1.5 font-semibold">
                       <Layers className="w-3.5 h-3.5 text-brand-bright" />
-                      <span>Left: Demo Form • Right: Swipe Software Pic</span>
+                      <span>Click or Swipe Right Edge for Software Pics</span>
                     </span>
                     <span className="inline-flex items-center gap-1 font-bold text-brand-bright group-hover:translate-x-1 transition-transform">
-                      <span>Launch</span>
+                      <span>Preview</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
