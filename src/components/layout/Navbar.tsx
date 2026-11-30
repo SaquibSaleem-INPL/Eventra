@@ -141,7 +141,7 @@ export function Navbar() {
             showArrow
             onClick={openFormPopup}
           >
-            Book Live Demo
+            Get Started
           </AnimatedButton>
         </div>
 
@@ -211,7 +211,7 @@ export function Navbar() {
                     openFormPopup();
                   }}
                 >
-                  Book Demo
+                  Get Started
                 </AnimatedButton>
               </div>
             </div>

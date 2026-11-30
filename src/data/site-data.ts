@@ -102,7 +102,7 @@ export const NAV_LINKS: NavItem[] = [
   { label: "Features", href: "#features" },
   { label: "Software", href: "#showcase" },
   { label: "Workflow", href: "#workflow" },
-  { label: "Demo", href: "#cta-banner" },
+  { label: "Get Started", href: "#cta-banner" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -112,7 +112,7 @@ export const HERO_DATA = {
   headlineAccent: "Billing for Modern Banquets",
   description:
     "Eventra transforms how banquet halls, marquees, and lawns operate. Replace paper registers with conflict-free scheduling, per-head menu quotes, and automated advance tracking.",
-  primaryCta: { label: "Book Free Live Demo", href: "#contact" },
+  primaryCta: { label: "Get Started Now", href: "#contact" },
   secondaryCta: { label: "Explore Software Tour", href: "#showcase" },
   heroImage: {
     src: "/images/dashboard-overview.jpg",

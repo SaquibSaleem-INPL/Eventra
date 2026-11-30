@@ -48,7 +48,7 @@ export function CtaBannerSection() {
                 </h2>
 
                 <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
-                  Swipe or click the Left edge anytime to open the Demo Booking
+                  Swipe or click the Left edge anytime to open the Quick Inquiry
                   Form, or swipe the Right edge to browse through Eventra&apos;s
                   live software screens.
                 </p>
@@ -62,7 +62,7 @@ export function CtaBannerSection() {
                     onClick={openFormPopup}
                   >
                     <ClipboardEdit className="w-4.5 h-4.5" />
-                    <span>Open Demo Form</span>
+                    <span>Open Inquiry Form</span>
                   </AnimatedButton>
 
                   <AnimatedButton

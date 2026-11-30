@@ -36,7 +36,7 @@ export function ContactCtaSection() {
             {/* Left Info */}
             <Reveal className="lg:col-span-6 space-y-6">
               <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand/20 text-brand-bright border border-brand/35">
-                Live Personalized Demo
+                Live Personalized Walkthrough
               </span>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -92,7 +92,7 @@ export function ContactCtaSection() {
                       <CheckCircle2 className="w-7 h-7" />
                     </div>
                     <h3 className="text-xl font-extrabold text-ink">
-                      Demo Request Received!
+                      Request Received!
                     </h3>
                     <p className="text-sm text-slate-body max-w-sm mx-auto">
                       Thank you,{" "}
@@ -125,7 +125,7 @@ export function ContactCtaSection() {
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
                       <h3 className="text-lg font-extrabold text-ink">
-                        Schedule Your Free Eventra Demo
+                        Schedule Your Eventra Walkthrough
                       </h3>
                       <p className="text-xs text-slate-muted mt-0.5">
                         Instant setup preview • No credit card required
@@ -218,7 +218,7 @@ export function ContactCtaSection() {
                       showArrow
                       className="w-full mt-2"
                     >
-                      Book Free Live Demo
+                      Submit Request
                     </AnimatedButton>
                   </form>
                 )}

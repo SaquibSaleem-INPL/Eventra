@@ -53,7 +53,7 @@ export function LeftFormPopup() {
           className="fixed inset-0 z-100 flex justify-start bg-royal/65 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
-          aria-label="Eventra Demo Booking Form"
+          aria-label="Eventra Quick Inquiry Form"
         >
           <motion.aside
             initial={{ x: "-100%" }}
@@ -76,10 +76,10 @@ export function LeftFormPopup() {
                   </span>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-brand-bright">
-                      {SITE_CONFIG.name} • Demo Form
+                      {SITE_CONFIG.name} • Quick Inquiry
                     </p>
                     <p className="text-sm font-bold text-white">
-                      Book Your Live Walkthrough
+                      Get Started With Eventra
                     </p>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ export function LeftFormPopup() {
                       <CheckCircle2 className="w-7 h-7" />
                     </div>
                     <h3 className="text-xl font-extrabold text-ink">
-                      Demo Request Confirmed!
+                      Request Confirmed!
                     </h3>
                     <p className="text-sm text-slate-body">
                       Thank you,{" "}
@@ -228,7 +228,7 @@ export function LeftFormPopup() {
                       showArrow
                       className="w-full mt-2"
                     >
-                      Confirm Demo Request
+                      Confirm Request
                     </AnimatedButton>
                   </form>
                 )}

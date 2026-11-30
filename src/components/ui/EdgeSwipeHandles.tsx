@@ -29,7 +29,7 @@ export function EdgeSwipeHandles() {
 
   return (
     <>
-      {/* LEFT EDGE HANDLE — Swipe Right or Click to Open Demo Form */}
+      {/* LEFT EDGE HANDLE — Swipe Right or Click to Open Inquiry Form */}
       <motion.div
         initial={{ x: -10, opacity: 0 }}
         animate={{ x: 0, opacity: 1 }}
@@ -45,12 +45,12 @@ export function EdgeSwipeHandles() {
           onClick={openFormPopup}
           whileHover={{ x: 4 }}
           whileTap={{ scale: 0.96 }}
-          aria-label="Open Demo Form Popup"
+          aria-label="Open Inquiry Form Popup"
           className="group flex flex-col items-center gap-2 py-3.5 px-2 sm:px-2.5 rounded-r-2xl bg-royal text-white border border-l-0 border-brand/60 shadow-[6px_10px_30px_-6px_rgba(8,19,71,0.55)] hover:bg-royal-mid transition-colors cursor-pointer"
         >
           <ClipboardEdit className="w-4 h-4 text-brand-bright transition-transform group-hover:scale-110" />
           <span className="[writing-mode:vertical-rl] rotate-180 text-[11px] font-bold uppercase tracking-widest text-slate-100">
-            Demo Form
+            Inquiry Form
           </span>
         </motion.button>
       </motion.div>

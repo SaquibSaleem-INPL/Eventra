@@ -44,7 +44,7 @@ export function Footer() {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <AnimatedButton href="#contact" variant="primary" size="sm" showArrow>
-                Schedule Free Demo
+                Get Started Free
               </AnimatedButton>
               <AnimatedButton href="#showcase" variant="outline-light" size="sm">
                 View Software
@@ -110,10 +110,10 @@ export function Footer() {
               Modules
             </AnimatedLink>
             <AnimatedLink href="#cta-banner" tone="light" className="text-xs">
-              Interactive Demo
+              Quick Inquiry
             </AnimatedLink>
             <AnimatedLink href="#contact" tone="light" className="text-xs">
-              Request Demo
+              Contact Sales
             </AnimatedLink>
           </div>
         </div>

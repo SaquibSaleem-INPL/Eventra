@@ -230,7 +230,7 @@ export function RightSoftwarePopup() {
             {/* Footer Switch to Left Form Popup */}
             <div className="p-5 bg-royal-mid border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-slate-300">
-                Swipe right to close, or book a live demo:
+                Swipe right to close, or get started today:
               </span>
               <AnimatedButton
                 type="button"
@@ -239,7 +239,7 @@ export function RightSoftwarePopup() {
                 showArrow
                 onClick={openFormPopup}
               >
-                Open Demo Form
+                Open Inquiry Form
               </AnimatedButton>
             </div>
           </motion.aside>
