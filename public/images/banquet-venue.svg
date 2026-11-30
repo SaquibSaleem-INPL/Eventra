@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="240" height="675" fill="#0B132B"/>
+  <rect x="28" y="34" width="40" height="40" rx="10" fill="#C59B27"/>
+  <text x="41" y="62" fill="#0B132B" font-family="system-ui, sans-serif" font-size="22" font-weight="800">B</text>
+  <text x="82" y="54" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">BMS Floor</text>
+  <text x="82" y="72" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Venue Planner</text>
+
+  <rect x="20" y="110" width="200" height="42" rx="10" fill="#142142" stroke="#C59B27" stroke-opacity="0.45"/>
+  <text x="42" y="136" fill="#DFBE5F" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Hilltop Grand Hall</text>
+
+  <rect x="20" y="164" width="200" height="42" rx="10" fill="transparent"/>
+  <text x="42" y="190" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Courtyard Marquee</text>
+
+  <rect x="20" y="218" width="200" height="42" rx="10" fill="transparent"/>
+  <text x="42" y="244" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Emerald Pavilion</text>
+
+  <rect x="20" y="272" width="200" height="42" rx="10" fill="transparent"/>
+  <text x="42" y="298" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Royal Lawn B</text>
+
+  <rect x="28" y="575" width="184" height="68" rx="12" fill="#142142"/>
+  <text x="44" y="602" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">TOTAL CAPACITY</text>
+  <text x="44" y="628" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">850 Guests</text>
+
+  <!-- Main Floor Canvas -->
+  <text x="284" y="58" fill="#0B132B" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Hall Floor &amp; Seating Proposal — Hilltop Grand Hall</text>
+  <text x="284" y="84" fill="#475569" font-family="system-ui, sans-serif" font-size="14">Evening Walima Setup • 60 Round Tables • Royal Gold Stage</text>
+
+  <rect x="970" y="34" width="190" height="44" rx="10" fill="#0B132B"/>
+  <text x="1008" y="61" fill="#DFBE5F" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Export Floor PDF</text>
+
+  <rect x="284" y="114" width="876" height="516" rx="20" fill="#FFFFFF" stroke="#E8E1D3" stroke-width="2"/>
+
+  <!-- Stage -->
+  <rect x="520" y="146" width="404" height="68" rx="14" fill="#0B132B"/>
+  <rect x="532" y="156" width="380" height="48" rx="10" fill="#142142" stroke="#C59B27" stroke-width="1.5"/>
+  <text x="640" y="186" fill="#DFBE5F" font-family="system-ui, sans-serif" font-size="16" font-weight="700">BRIDAL STAGE &amp; FLORAL BACKDROP</text>
+
+  <!-- Walkway -->
+  <rect x="692" y="214" width="60" height="360" fill="#FBF5E4"/>
+  <line x1="722" y1="224" x2="722" y2="564" stroke="#C59B27" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Left Tables -->
+  <g fill="#FFFFFF" stroke="#C59B27" stroke-width="2.5">
+    <circle cx="380" cy="276" r="32"/><circle cx="490" cy="276" r="32"/><circle cx="600" cy="276" r="32"/>
+    <circle cx="380" cy="382" r="32"/><circle cx="490" cy="382" r="32"/><circle cx="600" cy="382" r="32"/>
+    <circle cx="380" cy="488" r="32"/><circle cx="490" cy="488" r="32"/><circle cx="600" cy="488" r="32"/>
+  </g>
+  <!-- Right Tables -->
+  <g fill="#FFFFFF" stroke="#0B132B" stroke-opacity="0.35" stroke-width="2.5">
+    <circle cx="844" cy="276" r="32"/><circle cx="954" cy="276" r="32"/><circle cx="1064" cy="276" r="32"/>
+    <circle cx="844" cy="382" r="32"/><circle cx="954" cy="382" r="32"/><circle cx="1064" cy="382" r="32"/>
+    <circle cx="844" cy="488" r="32"/><circle cx="954" cy="488" r="32"/><circle cx="1064" cy="488" r="32"/>
+  </g>
+
+  <!-- Table Labels -->
+  <g fill="#0B132B" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="380" y="280">VIP 1</text><text x="490" y="280">VIP 2</text><text x="600" y="280">VIP 3</text>
+    <text x="380" y="386">T-04</text><text x="490" y="386">T-05</text><text x="600" y="386">T-06</text>
+    <text x="380" y="492">T-07</text><text x="490" y="492">T-08</text><text x="600" y="492">T-09</text>
+    <text x="844" y="280">VIP 4</text><text x="954" y="280">VIP 5</text><text x="1064" y="280">VIP 6</text>
+    <text x="844" y="386">T-10</text><text x="954" y="386">T-11</text><text x="1064" y="386">T-12</text>
+    <text x="844" y="492">T-13</text><text x="954" y="492">T-14</text><text x="1064" y="492">T-15</text>
+  </g>
+
+  <!-- Buffet & Entry Zone -->
+  <rect x="330" y="562" width="280" height="44" rx="10" fill="#FBF5E4" stroke="#E8E1D3"/>
+  <text x="470" y="589" fill="#0B132B" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">LIVE BUFFET &amp; BBQ ZONE</text>
+
+  <rect x="834" y="562" width="280" height="44" rx="10" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="974" y="589" fill="#065F46" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">VALET &amp; GRAND ENTRANCE</text>
+</svg>
