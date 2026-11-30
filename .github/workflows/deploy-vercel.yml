@@ -1,0 +1,77 @@
+name: CD — Deploy Eventra to Vercel
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: vercel-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+jobs:
+  deploy:
+    name: Build & Deploy to Vercel
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Check Vercel CI Secrets
+        id: check-secrets
+        run: |
+          if [ -z "$VERCEL_TOKEN" ] || [ -z "$VERCEL_ORG_ID" ] || [ -z "$VERCEL_PROJECT_ID" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::VERCEL_TOKEN, VERCEL_ORG_ID, or VERCEL_PROJECT_ID not set in GitHub Secrets. Skipping CLI deploy (Vercel Git Integration will handle deploys)."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies & run checks
+        if: steps.check-secrets.outputs.ready == 'true'
+        run: |
+          npm ci
+          npm run typecheck
+          npm run lint
+
+      - name: Install pinned Vercel CLI
+        if: steps.check-secrets.outputs.ready == 'true'
+        run: npm install -g vercel@41
+
+      - name: Pull Vercel Preview Environment
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name == 'pull_request'
+        run: vercel pull --yes --environment=preview
+
+      - name: Build Preview Artifact
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name == 'pull_request'
+        run: vercel build
+
+      - name: Deploy Preview to Vercel
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name == 'pull_request'
+        run: vercel deploy --prebuilt
+
+      - name: Pull Vercel Production Environment
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name != 'pull_request'
+        run: vercel pull --yes --environment=production
+
+      - name: Build Production Artifact
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name != 'pull_request'
+        run: vercel build --prod
+
+      - name: Deploy Production to Vercel
+        if: steps.check-secrets.outputs.ready == 'true' && github.event_name != 'pull_request'
+        run: vercel deploy --prebuilt --prod
