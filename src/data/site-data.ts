@@ -5,8 +5,7 @@ export interface NavItem {
 
 export interface ClientVenue {
   name: string;
-  city: string;
-  halls: string;
+  category: string;
   featured?: boolean;
 }
 
@@ -131,18 +130,29 @@ export const HERO_DATA = {
 };
 
 export const CLIENT_VENUES: ClientVenue[] = [
-  { name: "Hilltop Banquet", city: "Main Boulevard", halls: "4 Halls", featured: true },
-  { name: "Courtyard Marquee", city: "Garden Town", halls: "3 Lawns", featured: true },
-  { name: "Royal Palm Banquet", city: "Canal View", halls: "5 Halls" },
-  { name: "Grand Emerald Hall", city: "City Center", halls: "3 Halls" },
-  { name: "Crown Palace Events", city: "Ring Road", halls: "6 Halls" },
-  { name: "Serene Lawn & Marquee", city: "Gulberg", halls: "2 Lawns" },
-  { name: "Rosewood Courtyard", city: "Model Town", halls: "3 Halls" },
-  { name: "Crystal Pavilion", city: "Airport Road", halls: "4 Halls" },
-  { name: "Pearl Regency Banquet", city: "DHA Phase 5", halls: "5 Halls" },
-  { name: "Velvet Terrace", city: "Clifton", halls: "2 Halls" },
-  { name: "Golden Lotus Marquee", city: "GT Road", halls: "4 Halls" },
-  { name: "Heritage Grand Hall", city: "University Rd", halls: "3 Halls" },
+  { name: "Hilltop Banquet", category: "Verified Client", featured: true },
+  { name: "Courtyard Marquee", category: "Verified Client", featured: true },
+  { name: "Royal Sangam Banquet", category: "Banquet Hall" },
+  { name: "Saffron Banquet", category: "Banquet Hall" },
+  { name: "Maqbool Banquet", category: "Banquet Hall" },
+  { name: "H M", category: "Banquet Partner" },
+  { name: "F S", category: "Banquet Partner" },
+  { name: "Dolee Banquet", category: "Banquet Hall" },
+  { name: "City Banquet", category: "Banquet Hall" },
+  { name: "Alfalah Banquet", category: "Banquet Hall" },
+  { name: "The Venue Banquet", category: "Banquet Hall" },
+  { name: "Concord Banquet", category: "Banquet Hall" },
+  { name: "Precious Banquet", category: "Banquet Hall" },
+  { name: "Amber Banquet", category: "Banquet Hall" },
+  { name: "Paras Banquet", category: "Banquet Hall" },
+  { name: "Bella Vista Banquet", category: "Banquet Hall" },
+  { name: "HB Group Area 51 Event Area", category: "Event Area" },
+  { name: "Syed Banquet", category: "Banquet Hall" },
+  { name: "Arsha-e-Syed Banquet", category: "Banquet Hall" },
+  { name: "Roses Banquet", category: "Banquet Hall" },
+  { name: "Jhumar Banquet", category: "Banquet Hall" },
+  { name: "Grand Sapphire Banquet", category: "Banquet Hall" },
+  { name: "Grand Empire", category: "Event Venue" },
 ];
 
 export const FEATURES_DATA: FeatureItem[] = [
