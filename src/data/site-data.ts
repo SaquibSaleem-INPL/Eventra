@@ -100,7 +100,7 @@ export const NAV_LINKS: NavItem[] = [
   { label: "Features", href: "#features" },
   { label: "Software", href: "#showcase" },
   { label: "Workflow", href: "#workflow" },
-  { label: "Get Started", href: "#cta-banner" },
+  { label: "Contact Now", href: "#contact" },
   { label: "FAQ", href: "#faq" },
 ];
 

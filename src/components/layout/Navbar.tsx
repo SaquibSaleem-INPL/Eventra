@@ -10,7 +10,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function Navbar() {
-  const { openFormPopup, openDemoPopup } = useDemoModal();
+  const { openDemoPopup } = useDemoModal();
   const [scrolled, setScrolled] = useState(false);
   const [activeHash, setActiveHash] = useState("#overview");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -126,22 +126,13 @@ export function Navbar() {
         </nav>
 
         {/* Right Actions */}
-        <div className="hidden md:flex items-center gap-2 lg:gap-2.5 shrink-0">
-          <a
-            href={SITE_CONFIG.phoneHref}
-            className="hidden xl:inline-flex bms-link-underline text-sm font-semibold text-slate-200 hover:text-brand-bright px-1 py-1 whitespace-nowrap"
-          >
-            <PhoneCall className="w-4 h-4 text-brand-bright" />
-            <span>Sales</span>
-          </a>
-
+        <div className="hidden md:flex items-center gap-2.5 shrink-0">
           <AnimatedButton
-            type="button"
+            href="#contact"
             variant="outline-light"
             size="sm"
-            onClick={openDemoPopup}
           >
-            Request a Demo
+            Contact Now
           </AnimatedButton>
 
           <AnimatedButton
@@ -149,9 +140,10 @@ export function Navbar() {
             variant="primary"
             size="sm"
             showArrow
-            onClick={openFormPopup}
+            onClick={openDemoPopup}
+            className="ring-2 ring-brand-bright/35"
           >
-            Get Started
+            Request a Demo
           </AnimatedButton>
         </div>
 
@@ -213,15 +205,12 @@ export function Navbar() {
                 </a>
                 <div className="flex items-center gap-2">
                   <AnimatedButton
-                    type="button"
+                    href="#contact"
                     variant="outline-light"
                     size="sm"
-                    onClick={() => {
-                      setMobileOpen(false);
-                      openDemoPopup();
-                    }}
+                    onClick={() => setMobileOpen(false)}
                   >
-                    Request a Demo
+                    Contact Now
                   </AnimatedButton>
                   <AnimatedButton
                     type="button"
@@ -230,10 +219,10 @@ export function Navbar() {
                     showArrow
                     onClick={() => {
                       setMobileOpen(false);
-                      openFormPopup();
+                      openDemoPopup();
                     }}
                   >
-                    Get Started
+                    Request a Demo
                   </AnimatedButton>
                 </div>
               </div>

@@ -85,7 +85,7 @@ export function HeroSection() {
               ))}
             </motion.ul>
 
-            {/* Primary & Secondary CTAs (Balanced 2-Button Row + Tour Action) */}
+            {/* Primary & Secondary CTAs (Swapped: Explore Software Tour + Request a Demo, Get Started Now below) */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -98,10 +98,10 @@ export function HeroSection() {
                   variant="primary"
                   size="lg"
                   showArrow
-                  onClick={openFormPopup}
+                  onClick={openSoftwarePopup}
                   className="w-full sm:w-auto"
                 >
-                  {HERO_DATA.primaryCta.label}
+                  {HERO_DATA.secondaryCta.label}
                 </AnimatedButton>
                 <AnimatedButton
                   type="button"
@@ -117,10 +117,10 @@ export function HeroSection() {
               <div>
                 <button
                   type="button"
-                  onClick={openSoftwarePopup}
+                  onClick={openFormPopup}
                   className="bms-link-underline text-sm font-semibold text-brand-bright hover:text-white cursor-pointer"
                 >
-                  <span>{HERO_DATA.secondaryCta.label} →</span>
+                  <span>{HERO_DATA.primaryCta.label} →</span>
                 </button>
               </div>
             </motion.div>
