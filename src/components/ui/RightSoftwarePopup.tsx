@@ -256,8 +256,8 @@ export function RightSoftwarePopup() {
               {/* Footer Switch to Inquiry Form Popup */}
               <div className="px-5 sm:px-8 py-4 bg-royal-mid border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
                 <span className="text-xs sm:text-sm text-slate-300">
-                  Click image to open full view, or swipe left/right to browse
-                  screens.
+                  Click image to open full view, or request Eventra for your
+                  banquet:
                 </span>
                 <AnimatedButton
                   type="button"
@@ -266,7 +266,7 @@ export function RightSoftwarePopup() {
                   showArrow
                   onClick={openFormPopup}
                 >
-                  Open Inquiry Form
+                  Request Software Setup
                 </AnimatedButton>
               </div>
             </motion.div>

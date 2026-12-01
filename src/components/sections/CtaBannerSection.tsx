@@ -43,14 +43,13 @@ export function CtaBannerSection() {
                 <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
                   See Every Screen Live &amp;{" "}
                   <span className="text-brand-bright">
-                    Book Your Custom Walkthrough
+                    Get Eventra for Your Banquet
                   </span>
                 </h2>
 
                 <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
-                  Swipe or click the Left edge anytime to open the Quick Inquiry
-                  Form, or swipe the Right edge to browse through Eventra&apos;s
-                  live software screens.
+                  Explore Eventra&apos;s software screens or submit a quick
+                  software inquiry for your banquet halls and marquees.
                 </p>
 
                 <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -62,7 +61,7 @@ export function CtaBannerSection() {
                     onClick={openFormPopup}
                   >
                     <ClipboardEdit className="w-4.5 h-4.5" />
-                    <span>Open Inquiry Form</span>
+                    <span>Request Software Setup</span>
                   </AnimatedButton>
 
                   <AnimatedButton

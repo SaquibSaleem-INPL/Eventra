@@ -50,7 +50,7 @@ export function EdgeSwipeHandles() {
         >
           <ClipboardEdit className="w-4 h-4 text-brand-bright transition-transform group-hover:scale-110" />
           <span className="[writing-mode:vertical-rl] rotate-180 text-[11px] font-bold uppercase tracking-widest text-slate-100">
-            Inquiry Form
+            Get Software
           </span>
         </motion.button>
       </motion.div>
