@@ -71,7 +71,7 @@ export function CtaBannerSection() {
                     onClick={openSoftwarePopup}
                   >
                     <MonitorPlay className="w-4.5 h-4.5" />
-                    <span>Swipe Software Pics</span>
+                    <span>View Software Images</span>
                   </AnimatedButton>
                 </div>
               </div>
@@ -88,7 +88,7 @@ export function CtaBannerSection() {
                   <div className="flex items-center justify-between px-2 pb-2.5 text-xs text-slate-200">
                     <span className="inline-flex items-center gap-1.5 font-semibold">
                       <Layers className="w-3.5 h-3.5 text-brand-bright" />
-                      <span>Click or Swipe Right Edge for Software Pics</span>
+                      <span>Click to Explore Software Images</span>
                     </span>
                     <span className="inline-flex items-center gap-1 font-bold text-brand-bright group-hover:translate-x-1 transition-transform">
                       <span>Preview</span>

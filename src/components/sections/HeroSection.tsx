@@ -176,7 +176,8 @@ export function HeroSection() {
                   src={HERO_DATA.heroImage.src}
                   alt={HERO_DATA.heroImage.alt}
                   fill
-                  priority
+                  preload
+                  loading="eager"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
                 />

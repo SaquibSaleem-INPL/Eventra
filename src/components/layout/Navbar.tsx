@@ -77,7 +77,8 @@ export function Navbar() {
               src={SITE_CONFIG.logoSrc}
               alt={`${SITE_CONFIG.name} — ${SITE_CONFIG.productTitle} Logo`}
               fill
-              priority
+              preload
+              loading="eager"
               sizes="144px"
               className="object-cover object-center scale-[1.24]"
             />

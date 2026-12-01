@@ -35,31 +35,35 @@ export function ContactCtaSection() {
               </p>
 
               <div className="space-y-3 pt-2">
-                <a
-                  href={SITE_CONFIG.phoneHref}
-                  className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
-                >
-                  <PhoneCall className="w-4.5 h-4.5 text-brand-bright" />
-                  <span>Software Sales: {SITE_CONFIG.phone}</span>
-                </a>
-                <div className="block" />
-                <a
-                  href={`mailto:${SITE_CONFIG.email}`}
-                  className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
-                >
-                  <Mail className="w-4.5 h-4.5 text-brand-bright" />
-                  <span>Email: {SITE_CONFIG.email}</span>
-                </a>
-                <div className="block" />
-                <a
-                  href={SITE_CONFIG.whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
-                >
-                  <MessageSquare className="w-4.5 h-4.5 text-brand-bright" />
-                  <span>Chat on WhatsApp Sales Desk</span>
-                </a>
+                <div>
+                  <a
+                    href={SITE_CONFIG.phoneHref}
+                    className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
+                  >
+                    <PhoneCall className="w-4.5 h-4.5 text-brand-bright" />
+                    <span>Software Sales: {SITE_CONFIG.phone}</span>
+                  </a>
+                </div>
+                <div>
+                  <a
+                    href={`mailto:${SITE_CONFIG.email}`}
+                    className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
+                  >
+                    <Mail className="w-4.5 h-4.5 text-brand-bright" />
+                    <span>Email: {SITE_CONFIG.email}</span>
+                  </a>
+                </div>
+                <div>
+                  <a
+                    href={SITE_CONFIG.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bms-link-underline text-sm sm:text-base font-semibold text-white hover:text-brand-bright"
+                  >
+                    <MessageSquare className="w-4.5 h-4.5 text-brand-bright" />
+                    <span>Chat on WhatsApp Sales Desk</span>
+                  </a>
+                </div>
               </div>
             </Reveal>
 

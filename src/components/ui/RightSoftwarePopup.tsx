@@ -163,6 +163,7 @@ export function RightSoftwarePopup() {
                             src={currentScreen.imageSrc}
                             alt={currentScreen.imageAlt}
                             fill
+                            loading="eager"
                             sizes="(max-width: 1024px) 100vw, 760px"
                             className="object-cover object-top select-none transition-transform duration-500 group-hover:scale-[1.015]"
                           />

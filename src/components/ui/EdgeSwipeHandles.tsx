@@ -76,7 +76,7 @@ export function EdgeSwipeHandles() {
         >
           <Monitor className="w-4 h-4 text-white transition-transform group-hover:scale-110" />
           <span className="[writing-mode:vertical-rl] text-[11px] font-bold uppercase tracking-widest text-white">
-            Software Pics
+            Software Images
           </span>
         </motion.button>
       </motion.div>

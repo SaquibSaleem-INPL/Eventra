@@ -85,7 +85,7 @@ export function LeftFormPopup() {
                 onClick={openSoftwarePopup}
                 className="bms-link-underline text-xs font-bold text-brand-hover hover:text-ink cursor-pointer"
               >
-                <span>Open Software Pics</span>
+                <span>Open Software Images</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
