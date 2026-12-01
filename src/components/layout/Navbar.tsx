@@ -10,7 +10,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function Navbar() {
-  const { openFormPopup } = useDemoModal();
+  const { openFormPopup, openDemoPopup } = useDemoModal();
   const [scrolled, setScrolled] = useState(false);
   const [activeHash, setActiveHash] = useState("#overview");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -126,14 +126,23 @@ export function Navbar() {
         </nav>
 
         {/* Right Actions */}
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden md:flex items-center gap-2.5 lg:gap-3">
           <a
             href={SITE_CONFIG.phoneHref}
             className="bms-link-underline text-sm font-semibold text-slate-200 hover:text-brand-bright px-1 py-1"
           >
             <PhoneCall className="w-4 h-4 text-brand-bright" />
-            <span>Sales</span>
+            <span className="hidden xl:inline">Sales</span>
           </a>
+
+          <AnimatedButton
+            type="button"
+            variant="outline-light"
+            size="sm"
+            onClick={openDemoPopup}
+          >
+            Request a Demo
+          </AnimatedButton>
 
           <AnimatedButton
             type="button"
@@ -194,7 +203,7 @@ export function Navbar() {
                   </motion.div>
                 );
               })}
-              <div className="pt-3 mt-2 border-t border-white/10 flex items-center justify-between gap-3">
+              <div className="pt-3 mt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2.5">
                 <a
                   href={SITE_CONFIG.phoneHref}
                   className="bms-link-underline text-sm font-semibold text-slate-200 hover:text-brand-bright py-2"
@@ -202,18 +211,31 @@ export function Navbar() {
                   <PhoneCall className="w-4 h-4 text-brand-bright" />
                   <span>{SITE_CONFIG.phone}</span>
                 </a>
-                <AnimatedButton
-                  type="button"
-                  variant="primary"
-                  size="sm"
-                  showArrow
-                  onClick={() => {
-                    setMobileOpen(false);
-                    openFormPopup();
-                  }}
-                >
-                  Get Started
-                </AnimatedButton>
+                <div className="flex items-center gap-2">
+                  <AnimatedButton
+                    type="button"
+                    variant="outline-light"
+                    size="sm"
+                    onClick={() => {
+                      setMobileOpen(false);
+                      openDemoPopup();
+                    }}
+                  >
+                    Request a Demo
+                  </AnimatedButton>
+                  <AnimatedButton
+                    type="button"
+                    variant="primary"
+                    size="sm"
+                    showArrow
+                    onClick={() => {
+                      setMobileOpen(false);
+                      openFormPopup();
+                    }}
+                  >
+                    Get Started
+                  </AnimatedButton>
+                </div>
               </div>
             </div>
           </motion.div>

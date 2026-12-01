@@ -15,7 +15,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { Reveal } from "@/components/ui/Reveal";
 
 export function CtaBannerSection() {
-  const { openFormPopup, openSoftwarePopup } = useDemoModal();
+  const { openFormPopup, openSoftwarePopup, openDemoPopup } = useDemoModal();
   const preview = SHOWCASE_TABS[0];
 
   return (
@@ -52,7 +52,7 @@ export function CtaBannerSection() {
                   software inquiry for your banquet halls and marquees.
                 </p>
 
-                <div className="pt-2 flex flex-wrap items-center gap-4">
+                <div className="pt-2 flex flex-wrap items-center gap-3.5">
                   <AnimatedButton
                     type="button"
                     variant="primary"
@@ -62,6 +62,15 @@ export function CtaBannerSection() {
                   >
                     <ClipboardEdit className="w-4.5 h-4.5" />
                     <span>Request Software Setup</span>
+                  </AnimatedButton>
+
+                  <AnimatedButton
+                    type="button"
+                    variant="ghost-light"
+                    size="lg"
+                    onClick={openDemoPopup}
+                  >
+                    <span>Request a Demo</span>
                   </AnimatedButton>
 
                   <AnimatedButton

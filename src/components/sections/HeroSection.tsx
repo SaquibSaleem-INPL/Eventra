@@ -15,7 +15,7 @@ import { AnimatedLink } from "@/components/ui/AnimatedLink";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function HeroSection() {
-  const { openFormPopup, openSoftwarePopup } = useDemoModal();
+  const { openFormPopup, openSoftwarePopup, openDemoPopup } = useDemoModal();
   return (
     <section
       id="overview"
@@ -90,7 +90,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className="pt-2 flex flex-wrap items-center gap-4"
+              className="pt-2 flex flex-wrap items-center gap-3.5"
             >
               <AnimatedButton
                 type="button"
@@ -100,6 +100,14 @@ export function HeroSection() {
                 onClick={openFormPopup}
               >
                 {HERO_DATA.primaryCta.label}
+              </AnimatedButton>
+              <AnimatedButton
+                type="button"
+                variant="ghost-light"
+                size="lg"
+                onClick={openDemoPopup}
+              >
+                Request a Demo
               </AnimatedButton>
               <AnimatedButton
                 type="button"
