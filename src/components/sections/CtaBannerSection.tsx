@@ -52,36 +52,41 @@ export function CtaBannerSection() {
                   software inquiry for your banquet halls and marquees.
                 </p>
 
-                <div className="pt-2 flex flex-wrap items-center gap-3.5">
-                  <AnimatedButton
-                    type="button"
-                    variant="primary"
-                    size="lg"
-                    showArrow
-                    onClick={openFormPopup}
-                  >
-                    <ClipboardEdit className="w-4.5 h-4.5" />
-                    <span>Request Software Setup</span>
-                  </AnimatedButton>
+                <div className="pt-2 space-y-3">
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                    <AnimatedButton
+                      type="button"
+                      variant="primary"
+                      size="lg"
+                      showArrow
+                      onClick={openFormPopup}
+                      className="w-full sm:w-auto"
+                    >
+                      <ClipboardEdit className="w-4.5 h-4.5" />
+                      <span>Request Software Setup</span>
+                    </AnimatedButton>
 
-                  <AnimatedButton
-                    type="button"
-                    variant="ghost-light"
-                    size="lg"
-                    onClick={openDemoPopup}
-                  >
-                    <span>Request a Demo</span>
-                  </AnimatedButton>
+                    <AnimatedButton
+                      type="button"
+                      variant="outline-light"
+                      size="lg"
+                      onClick={openDemoPopup}
+                      className="w-full sm:w-auto"
+                    >
+                      <span>Request a Demo</span>
+                    </AnimatedButton>
+                  </div>
 
-                  <AnimatedButton
-                    type="button"
-                    variant="outline-light"
-                    size="lg"
-                    onClick={openSoftwarePopup}
-                  >
-                    <MonitorPlay className="w-4.5 h-4.5" />
-                    <span>Explore Product Tour</span>
-                  </AnimatedButton>
+                  <div>
+                    <button
+                      type="button"
+                      onClick={openSoftwarePopup}
+                      className="bms-link-underline inline-flex items-center gap-2 text-sm font-semibold text-brand-bright hover:text-white cursor-pointer"
+                    >
+                      <MonitorPlay className="w-4 h-4" />
+                      <span>Explore Product Tour →</span>
+                    </button>
+                  </div>
                 </div>
               </div>
 

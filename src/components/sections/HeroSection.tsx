@@ -85,38 +85,44 @@ export function HeroSection() {
               ))}
             </motion.ul>
 
-            {/* Primary & Secondary CTAs */}
+            {/* Primary & Secondary CTAs (Balanced 2-Button Row + Tour Action) */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className="pt-2 flex flex-wrap items-center gap-3.5"
+              className="pt-2 space-y-3"
             >
-              <AnimatedButton
-                type="button"
-                variant="primary"
-                size="lg"
-                showArrow
-                onClick={openFormPopup}
-              >
-                {HERO_DATA.primaryCta.label}
-              </AnimatedButton>
-              <AnimatedButton
-                type="button"
-                variant="ghost-light"
-                size="lg"
-                onClick={openDemoPopup}
-              >
-                Request a Demo
-              </AnimatedButton>
-              <AnimatedButton
-                type="button"
-                variant="outline-light"
-                size="lg"
-                onClick={openSoftwarePopup}
-              >
-                {HERO_DATA.secondaryCta.label}
-              </AnimatedButton>
+              <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                <AnimatedButton
+                  type="button"
+                  variant="primary"
+                  size="lg"
+                  showArrow
+                  onClick={openFormPopup}
+                  className="w-full sm:w-auto"
+                >
+                  {HERO_DATA.primaryCta.label}
+                </AnimatedButton>
+                <AnimatedButton
+                  type="button"
+                  variant="outline-light"
+                  size="lg"
+                  onClick={openDemoPopup}
+                  className="w-full sm:w-auto"
+                >
+                  Request a Demo
+                </AnimatedButton>
+              </div>
+
+              <div>
+                <button
+                  type="button"
+                  onClick={openSoftwarePopup}
+                  className="bms-link-underline text-sm font-semibold text-brand-bright hover:text-white cursor-pointer"
+                >
+                  <span>{HERO_DATA.secondaryCta.label} →</span>
+                </button>
+              </div>
             </motion.div>
 
             {/* Quick Trust Metrics Strip */}

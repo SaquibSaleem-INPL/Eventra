@@ -61,12 +61,12 @@ export function Navbar() {
           : "bg-royal border-b border-white/8"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-19 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-19 flex items-center justify-between gap-3">
         {/* Brand Logo + Eventra Wordmark */}
         <Link
           href="#overview"
           onClick={() => handleLinkClick("#overview")}
-          className="group inline-flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand rounded-xl"
+          className="group inline-flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand rounded-xl"
         >
           <motion.div
             whileHover={{ scale: 1.04 }}
@@ -80,11 +80,11 @@ export function Navbar() {
               preload
               loading="eager"
               sizes="144px"
-              className="object-cover object-center scale-[1.24]"
+              className="object-cover object-center scale-[1.08]"
             />
           </motion.div>
 
-          <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold tracking-wide text-brand-bright group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors duration-200">
+          <span className="hidden sm:inline-flex lg:hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold tracking-wide text-brand-bright group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors duration-200 whitespace-nowrap">
             {SITE_CONFIG.name}
           </span>
         </Link>
@@ -92,7 +92,7 @@ export function Navbar() {
         {/* Desktop Navigation */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden lg:flex items-center gap-1 bg-white/8 border border-white/12 rounded-full px-2 py-1.5 backdrop-blur-sm"
+          className="hidden lg:flex items-center gap-0.5 xl:gap-1 bg-white/8 border border-white/12 rounded-full px-1.5 xl:px-2 py-1.5 backdrop-blur-sm"
         >
           {NAV_LINKS.map((item) => {
             const isActive = activeHash === item.href;
@@ -101,7 +101,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 onClick={() => handleLinkClick(item.href)}
-                className={`group relative px-3.5 py-1.5 text-sm font-medium rounded-full transition-colors duration-200 ${
+                className={`group relative whitespace-nowrap px-2.5 xl:px-3.5 py-1.5 text-xs xl:text-sm font-medium rounded-full transition-colors duration-200 ${
                   isActive
                     ? "text-white font-semibold"
                     : "text-slate-200 hover:text-white"
@@ -118,7 +118,7 @@ export function Navbar() {
                   {item.label}
                 </span>
                 {!isActive && (
-                  <span className="pointer-events-none absolute left-3.5 right-3.5 bottom-1 h-[2px] bg-brand-bright scale-x-0 group-hover:scale-x-100 transition-transform duration-250 origin-left rounded-full" />
+                  <span className="pointer-events-none absolute left-2.5 right-2.5 xl:left-3.5 xl:right-3.5 bottom-1 h-[2px] bg-brand-bright scale-x-0 group-hover:scale-x-100 transition-transform duration-250 origin-left rounded-full" />
                 )}
               </Link>
             );
@@ -126,13 +126,13 @@ export function Navbar() {
         </nav>
 
         {/* Right Actions */}
-        <div className="hidden md:flex items-center gap-2.5 lg:gap-3">
+        <div className="hidden md:flex items-center gap-2 lg:gap-2.5 shrink-0">
           <a
             href={SITE_CONFIG.phoneHref}
-            className="bms-link-underline text-sm font-semibold text-slate-200 hover:text-brand-bright px-1 py-1"
+            className="hidden xl:inline-flex bms-link-underline text-sm font-semibold text-slate-200 hover:text-brand-bright px-1 py-1 whitespace-nowrap"
           >
             <PhoneCall className="w-4 h-4 text-brand-bright" />
-            <span className="hidden xl:inline">Sales</span>
+            <span>Sales</span>
           </a>
 
           <AnimatedButton
