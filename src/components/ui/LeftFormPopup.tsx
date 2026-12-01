@@ -52,7 +52,7 @@ export function LeftFormPopup() {
             exit={{ opacity: 0, scale: 0.94, y: 14 }}
             transition={{ type: "spring", stiffness: 340, damping: 28 }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-lg rounded-3xl bg-surface text-ink border border-cool-border shadow-[0_32px_90px_-15px_rgba(8,19,71,0.65)] overflow-hidden my-auto"
+            className="relative w-[95vw] max-w-xl rounded-3xl bg-surface text-ink border border-cool-border shadow-[0_32px_90px_-15px_rgba(8,19,71,0.65)] overflow-hidden my-auto"
           >
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-5 bg-royal text-white border-b border-white/10">
