@@ -5,7 +5,13 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
-type Variant = "primary" | "dark" | "outline" | "ghost-light" | "outline-light";
+type Variant =
+  | "primary"
+  | "dark"
+  | "outline"
+  | "white"
+  | "ghost-light"
+  | "outline-light";
 type Size = "sm" | "md" | "lg";
 
 interface BaseProps {
@@ -32,6 +38,8 @@ const VARIANT_CLASSES: Record<Variant, string> = {
   dark: "bg-royal text-white font-semibold shadow-[0_10px_26px_-8px_rgba(8,19,71,0.45)] hover:bg-royal-mid hover:shadow-[0_14px_32px_-8px_rgba(8,19,71,0.6)] border border-white/10",
   outline:
     "bg-surface text-ink font-semibold border border-cool-border hover:border-brand hover:bg-brand-tint/60 hover:text-brand-hover shadow-xs",
+  white:
+    "bg-white text-royal font-bold border border-white shadow-[0_10px_28px_-6px_rgba(255,255,255,0.35)] hover:bg-brand-tint hover:text-brand-hover hover:border-brand-bright hover:shadow-[0_14px_34px_-6px_rgba(255,107,0,0.45)]",
   "ghost-light":
     "bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 hover:border-brand-bright/70 backdrop-blur-xs",
   "outline-light":

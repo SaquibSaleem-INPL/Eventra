@@ -68,8 +68,9 @@ export function CtaBannerSection() {
 
                     <AnimatedButton
                       type="button"
-                      variant="outline-light"
+                      variant="white"
                       size="lg"
+                      showArrow
                       onClick={openDemoPopup}
                       className="w-full sm:w-auto"
                     >

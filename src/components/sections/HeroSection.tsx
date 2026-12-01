@@ -15,7 +15,7 @@ import { AnimatedLink } from "@/components/ui/AnimatedLink";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function HeroSection() {
-  const { openFormPopup, openSoftwarePopup, openDemoPopup } = useDemoModal();
+  const { openSoftwarePopup, openDemoPopup } = useDemoModal();
   return (
     <section
       id="overview"
@@ -85,44 +85,33 @@ export function HeroSection() {
               ))}
             </motion.ul>
 
-            {/* Primary & Secondary CTAs (Swapped: Explore Software Tour + Request a Demo, Get Started Now below) */}
+            {/* Primary & Secondary CTAs */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className="pt-2 space-y-3"
+              className="pt-2 flex flex-col sm:flex-row sm:items-center gap-3.5"
             >
-              <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-                <AnimatedButton
-                  type="button"
-                  variant="primary"
-                  size="lg"
-                  showArrow
-                  onClick={openSoftwarePopup}
-                  className="w-full sm:w-auto"
-                >
-                  {HERO_DATA.secondaryCta.label}
-                </AnimatedButton>
-                <AnimatedButton
-                  type="button"
-                  variant="outline-light"
-                  size="lg"
-                  onClick={openDemoPopup}
-                  className="w-full sm:w-auto"
-                >
-                  Request a Demo
-                </AnimatedButton>
-              </div>
-
-              <div>
-                <button
-                  type="button"
-                  onClick={openFormPopup}
-                  className="bms-link-underline text-sm font-semibold text-brand-bright hover:text-white cursor-pointer"
-                >
-                  <span>{HERO_DATA.primaryCta.label} →</span>
-                </button>
-              </div>
+              <AnimatedButton
+                type="button"
+                variant="primary"
+                size="lg"
+                showArrow
+                onClick={openSoftwarePopup}
+                className="w-full sm:w-auto"
+              >
+                {HERO_DATA.secondaryCta.label}
+              </AnimatedButton>
+              <AnimatedButton
+                type="button"
+                variant="white"
+                size="lg"
+                showArrow
+                onClick={openDemoPopup}
+                className="w-full sm:w-auto"
+              >
+                Request a Demo
+              </AnimatedButton>
             </motion.div>
 
             {/* Quick Trust Metrics Strip */}
