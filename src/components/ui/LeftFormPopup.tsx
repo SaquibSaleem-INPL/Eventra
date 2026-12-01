@@ -32,7 +32,7 @@ export function LeftFormPopup() {
           className="fixed inset-0 z-100 flex items-center justify-center p-3 sm:p-5 bg-royal/70 backdrop-blur-md"
           role="dialog"
           aria-modal="true"
-          aria-label="Eventra Software Inquiry Form"
+          aria-label="Eventra Request a Demo Form"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.94, y: 16 }}
@@ -40,7 +40,7 @@ export function LeftFormPopup() {
             exit={{ opacity: 0, scale: 0.95, y: 12 }}
             transition={{ type: "spring", stiffness: 340, damping: 28 }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-xl max-h-[92dvh] flex flex-col rounded-2xl sm:rounded-3xl bg-surface text-ink border border-cool-border shadow-[0_32px_90px_-15px_rgba(8,19,71,0.65)] overflow-hidden"
+            className="relative w-full max-w-lg max-h-[92dvh] flex flex-col rounded-2xl sm:rounded-3xl bg-surface text-ink border border-cool-border shadow-[0_32px_90px_-15px_rgba(8,19,71,0.65)] overflow-hidden"
           >
             {/* Header */}
             <div className="shrink-0 flex items-center justify-between gap-3 px-4 sm:px-6 py-3.5 sm:py-4 bg-royal text-white border-b border-white/10">
@@ -50,10 +50,10 @@ export function LeftFormPopup() {
                 </span>
                 <div className="min-w-0">
                   <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-brand-bright truncate">
-                    {SITE_CONFIG.name} • Software Inquiry
+                    {SITE_CONFIG.name} • Live Demo
                   </p>
                   <p className="text-sm sm:text-base font-bold text-white truncate">
-                    Request Eventra Software for Your Venue
+                    Request a Demo for Your Banquet
                   </p>
                 </div>
               </div>
@@ -63,7 +63,7 @@ export function LeftFormPopup() {
                 whileHover={{ rotate: 90, scale: 1.06 }}
                 whileTap={{ scale: 0.92 }}
                 onClick={closePopup}
-                aria-label="Close software inquiry popup"
+                aria-label="Close Request a Demo popup"
                 className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white/10 hover:bg-brand text-white flex items-center justify-center border border-white/15 transition-colors cursor-pointer shrink-0"
               >
                 <X className="w-4 h-4 sm:w-4.5 sm:h-4.5" />

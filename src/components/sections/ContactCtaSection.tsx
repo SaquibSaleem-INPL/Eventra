@@ -23,9 +23,9 @@ export function ContactCtaSection() {
               </span>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-                Get{" "}
-                <span className="text-brand-bright">Eventra Software</span>{" "}
-                for Your Banquet Business
+                Request a{" "}
+                <span className="text-brand-bright">Live Demo</span> for Your
+                Banquet Business
               </h2>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
