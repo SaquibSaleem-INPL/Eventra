@@ -11,13 +11,15 @@ import {
 import { EdgeSwipeHandles } from "@/components/ui/EdgeSwipeHandles";
 import { LeftFormPopup } from "@/components/ui/LeftFormPopup";
 import { RightSoftwarePopup } from "@/components/ui/RightSoftwarePopup";
+import { ContactModal } from "@/components/ui/ContactModal";
 
-type ActiveDrawer = "closed" | "form" | "software";
+type ActiveDrawer = "closed" | "form" | "software" | "contact";
 
 interface DemoModalContextValue {
   activeDrawer: ActiveDrawer;
   openFormPopup: () => void;
   openSoftwarePopup: () => void;
+  openContactPopup: () => void;
   closePopup: () => void;
 }
 
@@ -44,6 +46,10 @@ export function DemoModalProvider({ children }: { children: ReactNode }) {
     setActiveDrawer("software");
   }, []);
 
+  const openContactPopup = useCallback(() => {
+    setActiveDrawer("contact");
+  }, []);
+
   const closePopup = useCallback(() => {
     setActiveDrawer("closed");
   }, []);
@@ -54,6 +60,7 @@ export function DemoModalProvider({ children }: { children: ReactNode }) {
         activeDrawer,
         openFormPopup,
         openSoftwarePopup,
+        openContactPopup,
         closePopup,
       }}
     >
@@ -61,6 +68,7 @@ export function DemoModalProvider({ children }: { children: ReactNode }) {
       <EdgeSwipeHandles />
       <LeftFormPopup />
       <RightSoftwarePopup />
+      <ContactModal />
     </DemoModalContext.Provider>
   );
 }

@@ -10,7 +10,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function Navbar() {
-  const { openFormPopup } = useDemoModal();
+  const { openFormPopup, openContactPopup } = useDemoModal();
   const [scrolled, setScrolled] = useState(false);
   const [activeHash, setActiveHash] = useState("#overview");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -136,9 +136,10 @@ export function Navbar() {
           </a>
 
           <AnimatedButton
-            href="#contact"
-            variant="outline-light"
+            type="button"
+            variant="ghost-light"
             size="sm"
+            onClick={openContactPopup}
           >
             Contact Now
           </AnimatedButton>
@@ -213,10 +214,13 @@ export function Navbar() {
                 </a>
                 <div className="flex items-center gap-2">
                   <AnimatedButton
-                    href="#contact"
-                    variant="outline-light"
+                    type="button"
+                    variant="ghost-light"
                     size="sm"
-                    onClick={() => setMobileOpen(false)}
+                    onClick={() => {
+                      setMobileOpen(false);
+                      openContactPopup();
+                    }}
                   >
                     Contact Now
                   </AnimatedButton>
