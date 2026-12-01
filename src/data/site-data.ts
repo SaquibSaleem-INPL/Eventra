@@ -114,7 +114,7 @@ export const HERO_DATA = {
   secondaryCta: { label: "Explore Software Tour", href: "#showcase" },
   heroImage: {
     src: "/images/software-dashboard.png",
-    alt: "Eventra Banquet Management System live yearly dashboard showing function counts, order dates, and collection reports",
+    alt: "Eventra Banquet Management System live day-wise dashboard showing active functions, collections, vendor payments, and distribution",
   },
   highlights: [
     "Zero Double-Bookings",
@@ -243,19 +243,19 @@ export const FEATURES_DATA: FeatureItem[] = [
 export const SHOWCASE_TABS: ShowcaseTab[] = [
   {
     id: "dashboard",
-    label: "Executive Dashboard",
-    badge: "Day / Month / Year",
-    title: "Live Function Counts, Orders & Revenue Collections",
+    label: "Live Dashboard",
+    badge: "Day-Wise Overview",
+    title: "Functions, Collections, Vendor Bills & Distribution",
     description:
-      "Track Day-Wise, Monthly, and Yearly banquet performance in one screen — monitor total function dates, order dates, collections, and refunds with Print & CSV export.",
+      "See today's active functions, new bookings, cash collections, refunds, vendor payments, and partner distributions on one unified command dashboard.",
     bullets: [
-      "Side-by-side Function Date, Order Date & Collection tables",
-      "Filter instantly by lawn, hall, or financial year",
+      "Daily Function invoice, advance & due breakdown",
+      "Real-time Collection, Refund & Vendor Payment tracking",
       "1-click Print Section and Export to CSV for owners",
     ],
     imageSrc: "/images/software-dashboard.png",
-    imageAlt: "Eventra Banquet Management System live yearly dashboard showing bookings and collections",
-    metricLabel: "Financial Clarity",
+    imageAlt: "Eventra Banquet Management System day-wise executive dashboard showing functions, collections, and vendor payments",
+    metricLabel: "Owner Visibility",
     metricValue: "100% Real-Time",
   },
   {
@@ -293,8 +293,42 @@ export const SHOWCASE_TABS: ShowcaseTab[] = [
     metricValue: "3.5x Faster",
   },
   {
+    id: "booking-ledger",
+    label: "Billing & Receipts",
+    badge: "Payment Ledger",
+    title: "Complete Booking List, Advances & Receipt Ledger",
+    description:
+      "Track every event's Invoice Amount, Advance, Partial, Full, and Due Balance alongside itemized service Receipt Summaries and staff attribution.",
+    bullets: [
+      "Nested Receipt & Refund summaries per event booking",
+      "Guest count, GRN, timing & staff creator audit trail",
+      "Filter by date range, hall, timing & booked-by staff",
+    ],
+    imageSrc: "/images/software-booking-ledger.png",
+    imageAlt: "Eventra Banquet Management System booking list and itemized receipt billing ledger",
+    metricLabel: "Billing Accuracy",
+    metricValue: "100% Audited",
+  },
+  {
+    id: "yearly-dashboard",
+    label: "Yearly Revenue",
+    badge: "Annual Finance",
+    title: "12-Month Function Counts, Orders & Revenue Totals",
+    description:
+      "Compare monthly function dates, order dates, cash collections, and refunds across the entire year with lawn-wise filtering and instant CSV export.",
+    bullets: [
+      "Side-by-side Function Date, Order Date & Collection tables",
+      "Instant year-over-year hall revenue monitoring",
+      "Print-ready summaries and CSV accounting exports",
+    ],
+    imageSrc: "/images/software-yearly-dashboard.png",
+    imageAlt: "Eventra Banquet Management System yearly revenue and collections dashboard",
+    metricLabel: "Financial Clarity",
+    metricValue: "12-Month View",
+  },
+  {
     id: "yearly-report",
-    label: "Yearly Occupancy Report",
+    label: "Yearly Occupancy",
     badge: "365-Day Matrix",
     title: "Annual 12-Month × 31-Day Hall Occupancy Report",
     description:
