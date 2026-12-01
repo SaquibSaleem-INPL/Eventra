@@ -78,14 +78,14 @@ export function LeftFormPopup() {
             {/* Footer Switch to Software Preview */}
             <div className="shrink-0 px-4 sm:px-6 py-3 sm:py-3.5 bg-canvas border-t border-cool-border flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-medium text-slate-body">
-                Want to view software screens first?
+                Want to explore software features first?
               </span>
               <button
                 type="button"
                 onClick={openSoftwarePopup}
                 className="bms-link-underline text-xs font-bold text-brand-hover hover:text-ink cursor-pointer"
               >
-                <span>Open Software Images</span>
+                <span>Explore Software Features</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>

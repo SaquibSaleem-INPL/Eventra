@@ -71,12 +71,12 @@ export function EdgeSwipeHandles() {
           onClick={openSoftwarePopup}
           whileHover={{ x: -4 }}
           whileTap={{ scale: 0.96 }}
-          aria-label="Open Software Preview Images Popup"
+          aria-label="Explore Software Features"
           className="group flex flex-col items-center gap-1.5 sm:gap-2 py-2.5 px-1.5 sm:py-3.5 sm:px-2.5 rounded-l-xl sm:rounded-l-2xl bg-brand text-white border border-r-0 border-brand-bright/60 shadow-[-6px_10px_30px_-6px_rgba(255,107,0,0.55)] hover:bg-brand-hover transition-colors cursor-pointer"
         >
           <Monitor className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white transition-transform group-hover:scale-110" />
           <span className="[writing-mode:vertical-rl] text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-white">
-            Software Images
+            Product Tour
           </span>
         </motion.button>
       </motion.div>

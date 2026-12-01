@@ -95,7 +95,7 @@ export function RightSoftwarePopup() {
                   <div className="min-w-0">
                     <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-brand-bright flex items-center gap-1.5 truncate">
                       <MoveHorizontal className="w-3.5 h-3.5 shrink-0" />
-                      <span>{SITE_CONFIG.name} • Software Preview</span>
+                      <span>{SITE_CONFIG.name} • Product Features Tour</span>
                     </p>
                     <p className="text-sm sm:text-base font-bold text-white truncate">
                       {currentScreen.label}
