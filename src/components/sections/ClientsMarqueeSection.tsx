@@ -7,44 +7,33 @@ import { CLIENT_VENUES, type ClientVenue } from "@/data/site-data";
 import { Reveal } from "@/components/ui/Reveal";
 import { AnimatedLink } from "@/components/ui/AnimatedLink";
 
-function ClientCard({ client }: { client: ClientVenue }) {
+function ClientCard({
+  client,
+  inGrid = false,
+}: {
+  client: ClientVenue;
+  inGrid?: boolean;
+}) {
   const initial = client.name.trim().charAt(0).toUpperCase();
 
   return (
     <div
-      className={`group flex items-center gap-3.5 px-4 sm:px-5 py-3 sm:py-3.5 rounded-2xl border transition-all duration-300 shrink-0 ${
-        client.featured
-          ? "bg-royal text-white border-brand/50 shadow-md hover:-translate-y-1 hover:shadow-lg"
-          : "bg-canvas text-ink border-cool-border hover:border-brand hover:bg-brand-tint/40 hover:-translate-y-1 shadow-2xs"
+      className={`group flex items-center gap-3.5 px-4 sm:px-5 py-3 sm:py-3.5 rounded-2xl border bg-canvas text-ink border-cool-border hover:border-brand hover:bg-brand-tint/40 hover:-translate-y-1 shadow-2xs transition-all duration-300 ${
+        inGrid ? "w-full" : "shrink-0"
       }`}
     >
-      <div
-        className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 font-extrabold text-sm transition-transform duration-300 group-hover:scale-105 ${
-          client.featured
-            ? "bg-brand text-white shadow-sm"
-            : "bg-royal text-white border border-royal-light"
-        }`}
-      >
+      <div className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 font-extrabold text-sm bg-royal text-white border border-royal-light transition-all duration-300 group-hover:scale-105 group-hover:bg-brand group-hover:border-brand-bright">
         {initial}
       </div>
       <div className="min-w-0">
-        <div className="flex items-center gap-2">
-          <p className="text-sm font-bold tracking-tight truncate">
-            {client.name}
-          </p>
-          {client.featured && (
-            <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-brand/20 text-brand-bright border border-brand/35 shrink-0">
-              Featured
-            </span>
-          )}
-        </div>
         <p
-          className={`text-xs ${
-            client.featured ? "text-slate-300" : "text-slate-muted"
+          className={`text-sm font-bold tracking-tight text-ink ${
+            inGrid ? "leading-snug" : "whitespace-nowrap"
           }`}
         >
-          {client.category}
+          {client.name}
         </p>
+        <p className="text-xs text-slate-muted">{client.category}</p>
       </div>
     </div>
   );
@@ -112,7 +101,7 @@ export function ClientsMarqueeSection() {
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
               {CLIENT_VENUES.map((client) => (
-                <ClientCard key={client.name} client={client} />
+                <ClientCard key={client.name} client={client} inGrid />
               ))}
             </div>
           </motion.div>

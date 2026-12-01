@@ -6,18 +6,17 @@ export interface NavItem {
 export interface ClientVenue {
   name: string;
   category: string;
-  featured?: boolean;
 }
 
 export interface FeatureItem {
   id: string;
   icon:
-    | "calendar"
-    | "utensils"
-    | "receipt"
-    | "users"
-    | "chart"
-    | "bell";
+  | "calendar"
+  | "utensils"
+  | "receipt"
+  | "users"
+  | "chart"
+  | "bell";
   title: string;
   description: string;
   highlight: string;
@@ -130,8 +129,8 @@ export const HERO_DATA = {
 };
 
 export const CLIENT_VENUES: ClientVenue[] = [
-  { name: "Hilltop Banquet", category: "Verified Client", featured: true },
-  { name: "Courtyard Marquee", category: "Verified Client", featured: true },
+  { name: "Hilltop Banquet", category: "Banquet Hall" },
+  { name: "Courtyard Marquee", category: "Marquee" },
   { name: "Royal Sangam Banquet", category: "Banquet Hall" },
   { name: "Saffron Banquet", category: "Banquet Hall" },
   { name: "Maqbool Banquet", category: "Banquet Hall" },
