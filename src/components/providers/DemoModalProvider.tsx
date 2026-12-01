@@ -4,6 +4,7 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useState,
   type ReactNode,
 } from "react";
@@ -24,6 +25,14 @@ const DemoModalContext = createContext<DemoModalContextValue | null>(null);
 
 export function DemoModalProvider({ children }: { children: ReactNode }) {
   const [activeDrawer, setActiveDrawer] = useState<ActiveDrawer>("closed");
+
+  // Auto-open the Right Software Images popup right when the website loads
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setActiveDrawer("software");
+    }, 350);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const openFormPopup = useCallback(() => {
     setActiveDrawer("form");
