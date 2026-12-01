@@ -15,7 +15,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { Reveal } from "@/components/ui/Reveal";
 
 export function CtaBannerSection() {
-  const { openFormPopup, openSoftwarePopup, openDemoPopup } = useDemoModal();
+  const { openFormPopup, openSoftwarePopup } = useDemoModal();
   const preview = SHOWCASE_TABS[0];
 
   return (
@@ -71,7 +71,7 @@ export function CtaBannerSection() {
                       variant="white"
                       size="lg"
                       showArrow
-                      onClick={openDemoPopup}
+                      onClick={openFormPopup}
                       className="w-full sm:w-auto"
                     >
                       <span>Request a Demo</span>

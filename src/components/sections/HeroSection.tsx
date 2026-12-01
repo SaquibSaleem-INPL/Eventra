@@ -15,7 +15,7 @@ import { AnimatedLink } from "@/components/ui/AnimatedLink";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function HeroSection() {
-  const { openSoftwarePopup, openDemoPopup } = useDemoModal();
+  const { openSoftwarePopup, openFormPopup } = useDemoModal();
   return (
     <section
       id="overview"
@@ -107,7 +107,7 @@ export function HeroSection() {
                 variant="white"
                 size="lg"
                 showArrow
-                onClick={openDemoPopup}
+                onClick={openFormPopup}
                 className="w-full sm:w-auto"
               >
                 Request a Demo

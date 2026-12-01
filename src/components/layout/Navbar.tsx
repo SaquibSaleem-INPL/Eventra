@@ -10,7 +10,7 @@ import { AnimatedButton } from "@/components/ui/AnimatedButton";
 import { useDemoModal } from "@/components/providers/DemoModalProvider";
 
 export function Navbar() {
-  const { openDemoPopup } = useDemoModal();
+  const { openFormPopup } = useDemoModal();
   const [scrolled, setScrolled] = useState(false);
   const [activeHash, setActiveHash] = useState("#overview");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -126,7 +126,15 @@ export function Navbar() {
         </nav>
 
         {/* Right Actions */}
-        <div className="hidden md:flex items-center gap-2.5 shrink-0">
+        <div className="hidden md:flex items-center gap-2.5 lg:gap-3 shrink-0">
+          <a
+            href={SITE_CONFIG.phoneHref}
+            className="bms-link-underline text-xs xl:text-sm font-semibold text-slate-200 hover:text-brand-bright px-1 py-1 whitespace-nowrap"
+          >
+            <PhoneCall className="w-4 h-4 text-brand-bright shrink-0" />
+            <span>Sales</span>
+          </a>
+
           <AnimatedButton
             href="#contact"
             variant="outline-light"
@@ -140,7 +148,7 @@ export function Navbar() {
             variant="primary"
             size="sm"
             showArrow
-            onClick={openDemoPopup}
+            onClick={openFormPopup}
             className="ring-2 ring-brand-bright/35"
           >
             Request a Demo
@@ -219,7 +227,7 @@ export function Navbar() {
                     showArrow
                     onClick={() => {
                       setMobileOpen(false);
-                      openDemoPopup();
+                      openFormPopup();
                     }}
                   >
                     Request a Demo
