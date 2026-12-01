@@ -61,7 +61,7 @@ export function CtaBannerSection() {
                     onClick={openFormPopup}
                   >
                     <ClipboardEdit className="w-4.5 h-4.5" />
-                    <span>Request a Demo</span>
+                    <span>Request Software Setup</span>
                   </AnimatedButton>
 
                   <AnimatedButton

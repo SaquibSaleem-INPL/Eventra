@@ -267,7 +267,7 @@ export function RightSoftwarePopup() {
                   showArrow
                   onClick={openFormPopup}
                 >
-                  Request a Demo
+                  Request Software Setup
                 </AnimatedButton>
               </div>
             </motion.div>

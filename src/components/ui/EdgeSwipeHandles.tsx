@@ -45,12 +45,12 @@ export function EdgeSwipeHandles() {
           onClick={openFormPopup}
           whileHover={{ x: 4 }}
           whileTap={{ scale: 0.96 }}
-          aria-label="Request a Demo Popup"
+          aria-label="Open Inquiry Form Popup"
           className="group flex flex-col items-center gap-1.5 sm:gap-2 py-2.5 px-1.5 sm:py-3.5 sm:px-2.5 rounded-r-xl sm:rounded-r-2xl bg-royal text-white border border-l-0 border-brand/60 shadow-[6px_10px_30px_-6px_rgba(8,19,71,0.55)] hover:bg-royal-mid transition-colors cursor-pointer"
         >
           <ClipboardEdit className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-bright transition-transform group-hover:scale-110" />
           <span className="[writing-mode:vertical-rl] rotate-180 text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-slate-100">
-            Request Demo
+            Get Software
           </span>
         </motion.button>
       </motion.div>

@@ -14,23 +14,29 @@ interface SoftwareInquiryFormProps {
 
 export function SoftwareInquiryForm({
   idPrefix,
-  title = "Request a Demo",
-  subtitle = "Enter your details below for a quick personalized walkthrough",
-  submitLabel = "Request a Demo",
+  title = "Get Eventra Software for Your Banquet",
+  subtitle = "Software setup inquiry • Tailored onboarding in 48 hours",
+  submitLabel = "Request Eventra Software",
 }: SoftwareInquiryFormProps) {
   const [submitted, setSubmitted] = useState(false);
   const [fullName, setFullName] = useState("");
-  const [banquetName, setBanquetName] = useState("");
-  const [email, setEmail] = useState("");
+  const [workEmail, setWorkEmail] = useState("");
   const [phone, setPhone] = useState("");
+  const [businessName, setBusinessName] = useState("");
+  const [city, setCity] = useState("");
+  const [hallsManaged, setHallsManaged] = useState("2-4 Halls / Marquees");
+  const [requirement, setRequirement] = useState(
+    "Complete BMS (Booking, Catering & Accounts)"
+  );
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (
       !fullName.trim() ||
-      !banquetName.trim() ||
-      !email.trim() ||
-      !phone.trim()
+      !workEmail.trim() ||
+      !phone.trim() ||
+      !businessName.trim() ||
+      !city.trim()
     ) {
       return;
     }
@@ -40,9 +46,10 @@ export function SoftwareInquiryForm({
   const resetForm = () => {
     setSubmitted(false);
     setFullName("");
-    setBanquetName("");
-    setEmail("");
+    setWorkEmail("");
     setPhone("");
+    setBusinessName("");
+    setCity("");
   };
 
   if (submitted) {
@@ -50,20 +57,22 @@ export function SoftwareInquiryForm({
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="py-7 text-center space-y-4"
+        className="py-8 text-center space-y-4"
       >
         <div className="w-14 h-14 mx-auto rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center border border-emerald-200">
           <CheckCircle2 className="w-7 h-7" />
         </div>
         <h3 className="text-xl font-extrabold text-ink">
-          Demo Request Received!
+          Software Inquiry Received!
         </h3>
         <p className="text-sm text-slate-body max-w-md mx-auto leading-relaxed">
           Thank you, <span className="font-semibold text-ink">{fullName}</span>.
-          Our team will contact you for{" "}
-          <span className="font-semibold text-ink">{banquetName}</span> at{" "}
+          Our Eventra software specialist will contact{" "}
+          <span className="font-semibold text-ink">{businessName}</span> ({city}{" "}
+          • {hallsManaged}) regarding{" "}
+          <span className="font-semibold text-ink">{requirement}</span> at{" "}
           <span className="font-mono font-semibold text-ink">{phone}</span> and{" "}
-          <span className="font-semibold text-ink">{email}</span>.
+          <span className="font-semibold text-ink">{workEmail}</span>.
         </p>
         <AnimatedButton
           type="button"
@@ -71,7 +80,7 @@ export function SoftwareInquiryForm({
           size="sm"
           onClick={resetForm}
         >
-          Submit Another Request
+          Submit Another Software Inquiry
         </AnimatedButton>
       </motion.div>
     );
@@ -95,7 +104,7 @@ export function SoftwareInquiryForm({
             htmlFor={`${idPrefix}-name`}
             className="block text-xs font-bold text-ink mb-1.5"
           >
-            Your Name
+            Full Name
           </label>
           <input
             id={`${idPrefix}-name`}
@@ -110,18 +119,18 @@ export function SoftwareInquiryForm({
 
         <div>
           <label
-            htmlFor={`${idPrefix}-banquet`}
+            htmlFor={`${idPrefix}-email`}
             className="block text-xs font-bold text-ink mb-1.5"
           >
-            Banquet Name
+            Business Email
           </label>
           <input
-            id={`${idPrefix}-banquet`}
-            type="text"
+            id={`${idPrefix}-email`}
+            type="email"
             required
-            value={banquetName}
-            onChange={(e) => setBanquetName(e.target.value)}
-            placeholder="Enter banquet / marquee name"
+            value={workEmail}
+            onChange={(e) => setWorkEmail(e.target.value)}
+            placeholder="name@yourbanquet.com"
             className={inputClass}
           />
         </div>
@@ -130,18 +139,18 @@ export function SoftwareInquiryForm({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <div>
           <label
-            htmlFor={`${idPrefix}-email`}
+            htmlFor={`${idPrefix}-business`}
             className="block text-xs font-bold text-ink mb-1.5"
           >
-            Email Address
+            Banquet / Marquee Business Name
           </label>
           <input
-            id={`${idPrefix}-email`}
-            type="email"
+            id={`${idPrefix}-business`}
+            type="text"
             required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="name@yourbanquet.com"
+            value={businessName}
+            onChange={(e) => setBusinessName(e.target.value)}
+            placeholder="Enter venue or company name"
             className={inputClass}
           />
         </div>
@@ -163,6 +172,75 @@ export function SoftwareInquiryForm({
             className={inputClass}
           />
         </div>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <div>
+          <label
+            htmlFor={`${idPrefix}-city`}
+            className="block text-xs font-bold text-ink mb-1.5"
+          >
+            City / Location
+          </label>
+          <input
+            id={`${idPrefix}-city`}
+            type="text"
+            required
+            value={city}
+            onChange={(e) => setCity(e.target.value)}
+            placeholder="Lahore, Karachi, Islamabad"
+            className={inputClass}
+          />
+        </div>
+
+        <div>
+          <label
+            htmlFor={`${idPrefix}-halls`}
+            className="block text-xs font-bold text-ink mb-1.5"
+          >
+            Halls You Manage
+          </label>
+          <select
+            id={`${idPrefix}-halls`}
+            value={hallsManaged}
+            onChange={(e) => setHallsManaged(e.target.value)}
+            className={inputClass}
+          >
+            <option value="1 Hall / Lawn">1 Hall / Lawn</option>
+            <option value="2-4 Halls / Marquees">2–4 Halls / Marquees</option>
+            <option value="5+ Halls / Multi-Branch">
+              5+ Halls / Multi-Branch
+            </option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label
+          htmlFor={`${idPrefix}-requirement`}
+          className="block text-xs font-bold text-ink mb-1.5"
+        >
+          Primary Software Requirement
+        </label>
+        <select
+          id={`${idPrefix}-requirement`}
+          value={requirement}
+          onChange={(e) => setRequirement(e.target.value)}
+          className={inputClass}
+        >
+          <option value="Complete BMS (Booking, Catering & Accounts)">
+            Complete BMS (Booking, Catering &amp; Accounts)
+          </option>
+          <option value="Multi-Hall Calendar & Slot Control">
+            Multi-Hall Calendar &amp; Slot Control
+          </option>
+          <option value="Per-Head Menu & Invoicing Automation">
+            Per-Head Menu &amp; Invoicing Automation
+          </option>
+          <option value="Replacing Manual Registers / Spreadsheets">
+            Replacing Manual Registers / Spreadsheets
+          </option>
+        </select>
       </div>
 
       <AnimatedButton
